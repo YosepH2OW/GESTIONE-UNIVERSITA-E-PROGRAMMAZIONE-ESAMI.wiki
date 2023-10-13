@@ -1,0 +1,2 @@
+Welcome to the GESTIONE-UNIVERSITA-E-PROGRAMMAZIONE-ESAMI wiki!
+[ProgettoAA21-22 - Update 005.pdf](https://github.com/YosepH2OW/GESTIONE-UNIVERSITA-E-PROGRAMMAZIONE-ESAMI/files/12891424/ProgettoAA21-22.-.Update.005.pdf)
